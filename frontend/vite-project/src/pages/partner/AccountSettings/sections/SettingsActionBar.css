@@ -1,0 +1,30 @@
+.settings-action-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.06);
+  padding: 1.25rem 1.5rem;
+}
+
+.settings-action-bar__warning {
+  font-size: 0.8125rem;
+  color: #b8792a;
+  margin: 0;
+}
+
+.settings-action-bar__buttons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+@media (max-width: 640px) {
+  .settings-action-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

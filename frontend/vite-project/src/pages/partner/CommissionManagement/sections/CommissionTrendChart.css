@@ -1,0 +1,46 @@
+.commission-trend-chart {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.06);
+  padding: 1.5rem;
+}
+
+.commission-trend-chart__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.commission-trend-chart__title {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--text-heading);
+  margin: 0;
+}
+
+.commission-trend-chart__toggle {
+  display: flex;
+  gap: 0.25rem;
+  background-color: var(--bg-page);
+  border-radius: 8px;
+  padding: 0.2rem;
+}
+
+.commission-trend-chart__toggle-btn {
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: none;
+  border: none;
+  border-radius: 6px;
+  padding: 0.35rem 0.75rem;
+  cursor: pointer;
+}
+
+.commission-trend-chart__toggle-btn--active {
+  background-color: var(--brand);
+  color: var(--text-inverse);
+}

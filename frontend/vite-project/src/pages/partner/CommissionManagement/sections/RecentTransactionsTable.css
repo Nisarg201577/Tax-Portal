@@ -1,0 +1,103 @@
+.recent-transactions-table {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.06);
+  padding: 1.5rem;
+}
+
+.recent-transactions-table__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.recent-transactions-table__title {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--text-heading);
+  margin: 0;
+}
+
+.recent-transactions-table__controls {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.recent-transactions-table__search {
+  font-family: inherit;
+  font-size: 0.8125rem;
+  padding: 0.5rem 0.9rem;
+  border: 1.5px solid var(--border);
+  background-color: #000000;
+  color: var(--text-inverse);
+  border-radius: 8px;
+  outline: none;
+  min-width: 200px;
+}
+
+.recent-transactions-table__search:focus {
+  border-color: var(--text-heading);
+}
+
+.recent-transactions-table__filter-btn {
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background-color: var(--bg-surface);
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+}
+
+.recent-transactions-table__scroll {
+  overflow-x: auto;
+}
+
+.recent-transactions-table__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+
+.recent-transactions-table__table th {
+  text-align: left;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.recent-transactions-table__table td {
+  padding: 0.85rem 0.75rem;
+  border-bottom: 1px solid var(--bg-subtle);
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.recent-transactions-table__id {
+  font-weight: 700;
+  color: var(--text-heading);
+}
+
+.recent-transactions-table__amount {
+  font-weight: 700;
+}
+
+.recent-transactions-table__tds {
+  white-space: nowrap;
+}
+
+.recent-transactions-table__tds-rate {
+  opacity: 0.65;
+  font-size: 0.8em;
+}

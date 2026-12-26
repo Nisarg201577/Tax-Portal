@@ -1,0 +1,368 @@
+.pm {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.pm__topbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.pm__topbar h1 {
+  margin: 0 0 4px;
+  font-size: 21px;
+  color: var(--text-heading);
+}
+
+.pm__topbar p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted);
+  max-width: 480px;
+}
+
+.pm__topbar-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.pm__btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pm__btn svg {
+  width: 15px;
+  height: 15px;
+}
+
+.pm__btn--ghost {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.pm__btn--primary {
+  background: #111a2e;
+  border: none;
+  color: var(--text-inverse);
+}
+
+.pm__stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.pm-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.06);
+  padding: 18px 20px;
+}
+
+.pm-card__label {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.pm-card__value {
+  margin: 10px 0 4px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-heading);
+}
+
+.pm-card__change {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.pm-card__change.is-up {
+  color: var(--success-text);
+}
+
+.pm-card__change.is-warn {
+  color: var(--warning-text);
+}
+
+.pm__directory {
+  padding: 0;
+  overflow: hidden;
+}
+
+.pm__directory-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 18px 20px 0;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pm__directory-header h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  color: var(--text-heading);
+}
+
+.pm__tabs {
+  display: flex;
+  gap: 6px;
+}
+
+.pm__tab {
+  padding: 6px 14px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: var(--bg-subtle);
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.pm__tab--active {
+  background: #111a2e;
+  color: var(--text-inverse);
+}
+
+.pm__directory-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.pm__pager {
+  display: flex;
+  gap: 4px;
+}
+
+.pm__pager button {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  cursor: pointer;
+  color: var(--text-secondary);
+}
+
+.pm__table-wrap {
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+.pm__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.pm__table th {
+  text-align: left;
+  font-size: 10.5px;
+  letter-spacing: 0.03em;
+  color: var(--text-muted);
+  padding: 10px 20px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-subtle);
+  white-space: nowrap;
+}
+
+.pm__table td {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--bg-subtle);
+  color: var(--text-secondary);
+  vertical-align: middle;
+}
+
+.pm__pan {
+  font-weight: 700;
+  color: var(--text-heading);
+  white-space: nowrap;
+}
+
+.pm__partner-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pm__avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 10.5px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.pm__partner-name {
+  margin: 0;
+  font-weight: 600;
+  color: var(--text-heading);
+}
+
+.pm__partner-tier {
+  margin: 2px 0 0;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.pm__contact-email {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.pm__contact-phone {
+  margin: 2px 0 0;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.pm-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.pm-pill--verified {
+  background: #e7f8ee;
+  color: #1f9d55;
+}
+
+.pm-pill--pending {
+  background: #fff4e5;
+  color: #c07a00;
+}
+
+.pm-pill--active {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.pm-pill--suspended {
+  background: #fdeaea;
+  color: #d9433f;
+}
+
+.pm-pill--rejected {
+  background: #fdeaea;
+  color: #d9433f;
+}
+
+.pm__state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 240px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.pm__state--error {
+  color: var(--danger-text);
+}
+
+.pm__search {
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  min-width: 220px;
+  background: var(--bg-surface);
+}
+
+.pm__row-action {
+  padding: 5px 10px;
+  font-size: 11.5px;
+}
+
+.pm__row-error {
+  margin: 4px 0 0;
+  font-size: 10.5px;
+  color: var(--danger-text);
+}
+
+.pm__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-top: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+.pm__footer select {
+  margin-left: 6px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+
+.pm__pagination {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pm__pagination button {
+  min-width: 28px;
+  height: 28px;
+  padding: 0 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 12.5px;
+}
+
+.pm__pagination button.is-active {
+  background: #111a2e;
+  border-color: #111a2e;
+  color: var(--text-inverse);
+}
+
+.pm__pagination button:disabled,
+.pm__pager button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+@media (max-width: 1100px) {
+  .pm__stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

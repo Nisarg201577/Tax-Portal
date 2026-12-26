@@ -1,0 +1,325 @@
+/* ===========================
+   Overlay
+=========================== */
+
+.referral-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+
+  animation: fadeIn 0.25s ease;
+}
+
+/* ===========================
+   Modal
+=========================== */
+
+.referral-modal {
+  width: 700px;
+  max-width: 95%;
+
+  max-height: 90vh;
+  overflow-y: auto;
+
+  background: var(--bg-surface);
+  border-radius: 14px;
+
+  box-shadow:
+    0 20px 60px rgba(0,0,0,.25);
+
+  animation: popup .25s ease;
+}
+
+/* ===========================
+   Header
+=========================== */
+
+.referral-modal-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:20px 25px;
+
+  border-bottom:1px solid var(--border);
+}
+
+.referral-modal-header h2{
+  margin:0;
+  font-size:22px;
+  font-weight:700;
+  color: var(--text-heading);
+}
+
+.close-btn{
+  width:40px;
+  height:40px;
+
+  border:none;
+  border-radius:50%;
+
+  cursor:pointer;
+
+  background: var(--bg-subtle);
+  color:var(--text-secondary);
+
+  font-size:24px;
+
+  transition:.2s;
+}
+
+.close-btn:hover{
+  background:var(--border);
+}
+
+/* ===========================
+   Body
+=========================== */
+
+.referral-body{
+  padding:25px;
+
+  display:grid;
+
+  gap:18px;
+}
+
+.detail-row{
+  display:grid;
+
+  grid-template-columns:170px 1fr;
+
+  align-items:center;
+
+  gap:20px;
+}
+
+.detail-row span{
+  font-weight:600;
+  color:var(--text-muted);
+}
+
+.detail-row strong{
+  color: var(--text-heading);
+  font-weight:600;
+}
+
+/* ===========================
+   Notes
+=========================== */
+
+.notes-row{
+  align-items:flex-start;
+}
+
+.notes-row p{
+  margin:0;
+
+  padding:14px;
+
+  background: var(--bg-subtle);
+
+  border:1px solid var(--border);
+
+  border-radius:8px;
+
+  line-height:1.6;
+
+  color:var(--text-secondary);
+}
+
+/* ===========================
+   Select
+=========================== */
+
+.detail-row select{
+  width:220px;
+  background:var(--bg-surface);
+  color:var(--text-heading);
+
+  padding:10px 12px;
+
+  border-radius:8px;
+
+  border: 1px solid var(--border);
+
+  outline:none;
+
+  font-size:15px;
+
+  cursor:pointer;
+
+  transition:.2s;
+}
+
+.detail-row select:focus{
+  border-color:var(--accent);
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+.referral-footer{
+
+  display:flex;
+
+  justify-content:flex-end;
+
+  gap:12px;
+
+  padding:20px 25px;
+
+  border-top:1px solid var(--border);
+}
+
+.cancel-btn,
+.save-btn{
+
+  border:none;
+
+  padding:11px 22px;
+
+  border-radius:8px;
+
+  cursor:pointer;
+
+  font-size:15px;
+
+  font-weight:600;
+
+  transition:.25s;
+}
+
+.cancel-btn{
+
+  background: var(--bg-subtle);
+
+  color:var(--text-secondary);
+}
+
+.cancel-btn:hover{
+
+  background:var(--border);
+}
+
+.save-btn{
+
+  background:var(--accent);
+
+  color:var(--text-inverse);
+}
+
+.save-btn:hover{
+
+  background:#1d4ed8;
+}
+
+.cancel-btn:disabled,
+.save-btn:disabled{
+
+  opacity:.6;
+
+  cursor:not-allowed;
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+.referral-modal::-webkit-scrollbar{
+  width:8px;
+}
+
+.referral-modal::-webkit-scrollbar-thumb{
+  background:var(--scrollbar-thumb);
+  border-radius:20px;
+}
+
+/* ===========================
+   Animation
+=========================== */
+
+@keyframes fadeIn{
+
+  from{
+    opacity:0;
+  }
+
+  to{
+    opacity:1;
+  }
+}
+
+@keyframes popup{
+
+  from{
+    transform:translateY(20px) scale(.95);
+    opacity:0;
+  }
+
+  to{
+    transform:translateY(0) scale(1);
+    opacity:1;
+  }
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width:768px){
+
+  .referral-modal{
+
+    width:95%;
+  }
+
+  .detail-row{
+
+    grid-template-columns:1fr;
+
+    gap:8px;
+  }
+
+  .detail-row select{
+
+    width:100%;
+  }
+
+  .referral-footer{
+
+    flex-direction:column;
+  }
+
+  .cancel-btn,
+  .save-btn{
+
+    width:100%;
+  }
+
+}
+
+.rm-view-btn{
+    padding:6px 12px;
+    
+    border-radius:6px;
+    
+    background:#3145ae;
+    
+    color:var(--text-inverse);
+    
+    font-size:14px;
+    
+    font-weight:600;
+    
+    cursor:pointer;
+    
+    transition:.2s;
+}

@@ -1,0 +1,94 @@
+.verification-history-table {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.06);
+  padding: 1.5rem;
+}
+
+.verification-history-table__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.verification-history-table__title {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--text-heading);
+  margin: 0;
+}
+
+.verification-history-table__controls {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.verification-history-table__btn {
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background-color: var(--bg-surface);
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+}
+
+.verification-history-table__scroll {
+  overflow-x: auto;
+}
+
+.verification-history-table__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+
+.verification-history-table__table th {
+  text-align: left;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.verification-history-table__table td {
+  padding: 0.85rem 0.75rem;
+  border-bottom: 1px solid var(--bg-subtle);
+  color: var(--text-secondary);
+}
+
+.verification-history-table__doc-type {
+  font-weight: 700;
+  color: var(--text-heading);
+  white-space: nowrap;
+}
+
+.verification-history-table__remarks {
+  color: var(--text-muted);
+  max-width: 260px;
+}
+
+.verification-history-table__action-link {
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--accent);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.verification-history-table__action-link:hover {
+  text-decoration: underline;
+}
